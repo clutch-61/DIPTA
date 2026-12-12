@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.log
+*.out
+*.tmp
+.vscode/
+.idea/
+
+# experiment outputs and logs (never commit local runs)
+**/results/
+**/logs/
+launcher.log
+nohup.out
+
+# local dataset cache
+cache/
+
+# git metadata from vendored repos
+external/**/.git/
+
+# pretrained checkpoints — train or download separately (see README)
+**/model/*.pth
+**/model/*.pt
+!**/model/README.md
